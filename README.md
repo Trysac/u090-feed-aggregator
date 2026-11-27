@@ -1,7 +1,6 @@
 # feed-aggregator
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-feed-aggregator)](https://pypi.org/project/trysac-feed-aggregator/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-feed-aggregator)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u090-feed-aggregator/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u090-feed-aggregator/actions/workflows/ci.yml)
 
 Aggregate RSS 2.0, RSS 1.0, Atom and Hacker News items into normalized entries with DTD-free XML parsing, canonical URLs and deduplication
@@ -19,10 +18,12 @@ injected `fetch` function for tests; it does not store state, schedule polling o
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-feed-aggregator
+pip install "git+https://github.com/Trysac/u090-feed-aggregator"
 # or
-uv add trysac-feed-aggregator
+uv add "git+https://github.com/Trysac/u090-feed-aggregator"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
